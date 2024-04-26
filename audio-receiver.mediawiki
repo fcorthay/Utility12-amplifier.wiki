@@ -1,0 +1,12 @@
+= Audio receiver =
+
+The heart of the audio receiver is a [https://www.raspberrypi.com/products/ Raspberry Pi] board.
+
+== Displays ==
+
+The Raspberry&nbsp;Pi&nbsp;3 and higher boards provide both an [https://en.wikipedia.org/wiki/HDMI HDMI] connector for a standard display and a [https://en.wikipedia.org/wiki/Display_Serial_Interface Display Serial Interface] (DSI) for connecting touchscreen display.
+The HDMI output is great for the development phase.
+The DSI connection is to be used for later, standalone functioning.
+
+The [https://www.waveshare.com/product/raspberry-pi/displays/lcd-oled/7.9inch-dsi-lcd.htm Waveshare 7.9&nbsp;inch Capacitive Touch Display] is fine for a box with a limited height.
+It works pretty well with a Raspberry&nbsp;Pi&nbsp;3b+, I had some concerns mixing the displays a on a Raspberry&nbsp;Pi&nbsp;4 board.
