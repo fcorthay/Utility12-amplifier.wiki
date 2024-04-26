@@ -1,2 +1,13 @@
 = Utility 12 amplifier =
 
+The loudspeaker drivers are :
+* a [https://bcspeakers.com/en/products/hf-driver/1-4/8/de780tn-8 B&C DE780TN] HF driver
+* a [https://bcspeakers.com/en/products/lf-driver/12-0/8/12ndl88-8 B&C 12NDL88] LF driver
+
+They will be driven by a [https://www.pascal-audio.com/product/l-pro2hp/ Pascal L-PRO2HP amplifier module].
+This amplifier provides 2&nbsp;power outputs on 8&nbsp;&#x2126; loads : one 1500&nbsp;W and the other 400&nbsp;W.
+
+Two designs are presented :
+* with a [[passive splitting]] of the bands
+* with an [[active splitting]]
+
