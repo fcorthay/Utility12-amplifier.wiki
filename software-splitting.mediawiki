@@ -1,0 +1,22 @@
+= Software audio channel splitting =
+
+Having a Raspberry Pi (RPi) as an audio source, one can create a pipeline to split the audio into the Low Frequency (LF) and the High Frequency (HF) channels using [https://henquist.github.io/0.4.2/ CamillaDSP].
+
+== Installation ==
+
+The CamillaDSP web page explains how to [https://henquist.github.io/0.4.2/#installing install] the software.
+Here a specific guide for installing it on a RPi.
+
+Look for the [https://github.com/HEnquist/camilladsp/releases current version] of the binary and adapt :
+ VERSION='v2.0.3'
+ wget https://github.com/HEnquist/camilladsp/releases/download/v2.0.3/camilladsp-linux-armv7.tar.gz -P ~/Downloads/
+
+Install required libraries :
+ sudo apt install pkg-config
+ sudo apt install libasound2-dev
+ sudo apt install libpulse-dev
+ sudo apt install openssl libssl-dev
+
+Clone the CamillaDSP repository :
+
+<i>to be continued ...</i>
