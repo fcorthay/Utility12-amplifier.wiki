@@ -13,9 +13,10 @@ This amplifier provides 2&nbsp;power outputs on 8&nbsp;&#x2126; loads : one 1500
 
 == Band splitting ==
 
-Two designs are presented :
+Several designs are presented :
 * with a [[passive splitting]] of the bands
-* with an [[active splitting]]
+* with a [[software splitting]]
+* with a [[digital hardware splitting]]
 
 == Audio source ==
 
