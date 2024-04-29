@@ -5,4 +5,4 @@ The amplification with a passive splitting bases on the [https://www.bcspeakers.
 The boards are connected as shown :
 <img src="https://cdn.jsdelivr.net/gh/fcorthay/Utility12-amplifier/Drawings/splitter-passive.svg?sanitize=true">
 
-For this setup, one should use a standard audio amplifier, and not the Pascal L-PROHP2 which has a LF and an HF amplifying channels.
+For this setup, one should use a standard audio amplifier, and not the Pascal L-PROHP2 which has both a LF and an HF amplifying channels.
