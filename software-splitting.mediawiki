@@ -25,3 +25,7 @@ Install required libraries :
 -->
 
 <i>to be continued ...</i>
+
+=== Backend ===
+
+Web-based [https://github.com/HEnquist/camillagui-backend backend] for CamillaDSP
