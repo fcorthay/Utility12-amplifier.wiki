@@ -12,10 +12,7 @@ Look for the [https://github.com/HEnquist/camilladsp/releases current version] o
  wget https://github.com/HEnquist/camilladsp/releases/download/v2.0.3/camilladsp-linux-armv7.tar.gz -P ~/Downloads/
 
 Install required libraries :
- sudo apt install pkg-config
- sudo apt install libasound2-dev
- sudo apt install libpulse-dev
- sudo apt install openssl libssl-dev
+ sudo apt install -y libasound2-dev libpulse-dev libssl-dev
 
 Clone the CamillaDSP repository :
 
