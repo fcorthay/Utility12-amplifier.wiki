@@ -8,12 +8,20 @@ The CamillaDSP web page explains how to [https://henquist.github.io/0.4.2/#insta
 Here a specific guide for installing it on a RPi.
 
 Look for the [https://github.com/HEnquist/camilladsp/releases current version] of the binary and adapt :
+ uname -m
  VERSION='v2.0.3'
- wget https://github.com/HEnquist/camilladsp/releases/download/v2.0.3/camilladsp-linux-armv7.tar.gz -P ~/Downloads/
+ BINARY='camilladsp-linux-aarch64.tar.gz'
+ wget https://github.com/HEnquist/camilladsp/releases/download/$VERSION/$BINARY -P ~/Downloads/
+ sudo tar -xvf ~/Downloads/$BINARY -C /opt/
+ /opt/camilladsp --help
+<!--
+ curl -L -o ~/Downloads/$BINARY https://github.com/HEnquist/camilladsp/releases/download/$VERSION/$BINARY
+ file /opt/camilladsp
+-->
 
+<!--
 Install required libraries :
  sudo apt install -y libasound2-dev libpulse-dev libssl-dev
-
-Clone the CamillaDSP repository :
+-->
 
 <i>to be continued ...</i>
