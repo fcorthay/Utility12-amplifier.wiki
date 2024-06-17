@@ -28,6 +28,12 @@ Install required libraries :
 
 Sample configuration files are found in the [https://github.com/HEnquist/camilladsp-config/ config] page of
 [https://github.com/HEnquist/camilladsp/ CamillaDSP].
+Download the files to a local <code>CamillaDSP</code> directory :
+ mkdir ~/CamillaDSP
+ wget -O ~/Downloads/camilladsp-config.zip https://github.com/HEnquist/camilladsp-config/archive/refs/heads/master.zip
+ unzip ~/Downloads/camilladsp-config.zip -d ~/CamillaDSP/
+ mv ~/CamillaDSP/camilladsp-config-master/* ~/CamillaDSP/
+ rmdir ~/CamillaDSP/camilladsp-config-master
 
 === ALSA parameters ===
 
@@ -47,14 +53,8 @@ Alternatively, play something with the player/streamer you consider to use and c
 === Routing audio ===
 
 Audio can be sent to CamillaDSP using the ALSA loopback device.
-Edit <code>/etc/modules-load.d/aloop.conf</code> and write :
-<pre>
-# alsa loopback
-snd
-snd-timer
-snd-pcm
-snd-aloop
-</pre>
+Have it loading on boot :
+ sudo ln -s ~/CamillaDSP/aloop.conf /etc/modules-load.d/aloop.conf
 
 Reboot or load it :
  sudo modprobe snd-aloop
