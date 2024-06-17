@@ -59,6 +59,13 @@ Have it loading on boot :
 Reboot or load it :
  sudo modprobe snd-aloop
 
+=== CamillaDSP configuration ===
+
+Backup the reference configuration file :
+ cp ~/CamillaDSP/alsaconfig.yml ~/CamillaDSP/alsaconfig.yml.bak
+
+Edit the file and adapt the configuration values
+
 <i>to be continued ...</i>
 
 == Backend ==
