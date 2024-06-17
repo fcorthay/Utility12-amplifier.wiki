@@ -24,8 +24,43 @@ Install required libraries :
  sudo apt install -y libasound2-dev libpulse-dev libssl-dev
 -->
 
+== Configuration ==
+
+Sample configuration files are found in the [https://github.com/HEnquist/camilladsp-config/ config] page of
+[https://github.com/HEnquist/camilladsp/ CamillaDSP].
+
+=== ALSA parameters ===
+
+As presented in the [https://github.com/HEnquist/camilladsp/blob/master/backend_alsa.md ALSA] page of
+[https://github.com/HEnquist/camilladsp/ CamillaDSP], start with finding the ALSA device name :
+ aplay -l | grep ^card
+
+From this, find valid playback parameters having no sound playing (adapt the card id) :
+ CARD_ID=0
+ CARD_NAME=`aplay -l | grep "^card $CARD_ID" | cut -d ' ' -f 3`
+ aplay -v -D hw:$CARD_NAME /dev/zero --dump-hw-params 2>&1 | grep -iE '^format|^rate|^channels'
+
+Alternatively, play something with the player/streamer you consider to use and check its actual playback parameters :
+ CARD=card0
+ cat /proc/asound/$CARD/pcm0p/sub0/hw_params | grep -iE '^format|^rate|^channels'
+
+=== Routing audio ===
+
+Audio can be sent to CamillaDSP using the ALSA loopback device.
+Edit <code>/etc/modules-load.d/aloop.conf</code> and write :
+<pre>
+# alsa loopback
+snd
+snd-timer
+snd-pcm
+snd-aloop
+</pre>
+
+Reboot or load it :
+ sudo modprobe snd-aloop
+
 <i>to be continued ...</i>
 
-=== Backend ===
+== Backend ==
 
 Web-based [https://github.com/HEnquist/camillagui-backend backend] for CamillaDSP
