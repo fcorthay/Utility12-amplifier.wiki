@@ -64,7 +64,13 @@ Reboot or load it :
 Backup the reference configuration file :
  cp ~/CamillaDSP/alsaconfig.yml ~/CamillaDSP/alsaconfig.yml.bak
 
-Edit the file and adapt the configuration values
+Edit the file and adapt the configuration values.
+
+Run the DSP in one terminal window :
+ /opt/camilladsp ~/CamillaDSP/alsaconfig.yml
+
+Play a sound file from another terminal window :
+ aplay -D hw:Loopback,1,0 /usr/share/sounds/alsa/Front_Center.wav
 
 <i>to be continued ...</i>
 
