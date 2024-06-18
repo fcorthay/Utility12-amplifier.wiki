@@ -44,7 +44,8 @@ As presented in the [https://github.com/HEnquist/camilladsp/blob/master/backend_
 From this, find valid playback parameters having no sound playing (adapt the card id) :
  CARD_ID=0
  CARD_NAME=`aplay -l | grep "^card $CARD_ID" | cut -d ' ' -f 3`
- aplay -v -D hw:$CARD_NAME /dev/zero --dump-hw-params 2>&1 | grep -iE '^format|^rate|^channels'
+ speaker-test -D hw:$CARD_NAME -c 2 -t wav -l 2
+ aplay -v -D hw:$CARD_NAME --dump-hw-params /dev/zero 2>&1 | grep -iE '^format|^rate|^channels'
 
 Alternatively, play something with the player/streamer you consider to use and check its actual playback parameters :
  CARD=card0
