@@ -78,3 +78,11 @@ Play a sound file from another terminal window :
 == Backend ==
 
 Web-based [https://github.com/HEnquist/camillagui-backend backend] for CamillaDSP
+
+Look for the [https://github.com/HEnquist/camillagui-backend/releases current version] of the binary and adapt :
+ uname -m
+ VERSION='v2.1.1'
+ BINARY='camillagui.zip'
+ wget https://github.com/HEnquist/camillagui-backend/releases/download/$VERSION/$BINARY -P ~/Downloads/
+# sudo tar -xvf ~/Downloads/$BINARY -C /opt/
+
