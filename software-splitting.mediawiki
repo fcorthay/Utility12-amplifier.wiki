@@ -8,12 +8,15 @@ The CamillaDSP web page explains how to [https://henquist.github.io/0.4.2/#insta
 Here a specific guide for installing it on a RPi.
 
 Look for the [https://github.com/HEnquist/camilladsp/releases current version] of the binary and adapt :
- uname -m
- VERSION='v2.0.3'
- BINARY='camilladsp-linux-aarch64.tar.gz'
- wget https://github.com/HEnquist/camilladsp/releases/download/$VERSION/$BINARY -P ~/Downloads/
- sudo tar -xvf ~/Downloads/$BINARY -C /opt/
- /opt/camilladsp --help
+<pre>
+uname -m
+
+VERSION='v2.0.3'
+BINARY='camilladsp-linux-aarch64.tar.gz'
+wget https://github.com/HEnquist/camilladsp/releases/download/$VERSION/$BINARY -P ~/Downloads/
+sudo tar -xvf ~/Downloads/$BINARY -C /opt/
+/opt/camilladsp --help
+</pre>
 <!--
  curl -L -o ~/Downloads/$BINARY https://github.com/HEnquist/camilladsp/releases/download/$VERSION/$BINARY
  file /opt/camilladsp
@@ -29,11 +32,13 @@ Install required libraries :
 Sample configuration files are found in the [https://github.com/HEnquist/camilladsp-config/ config] page of
 [https://github.com/HEnquist/camilladsp/ CamillaDSP].
 Download the files to a local <code>CamillaDSP</code> directory :
- mkdir ~/CamillaDSP
- wget -O ~/Downloads/camilladsp-config.zip https://github.com/HEnquist/camilladsp-config/archive/refs/heads/master.zip
- unzip ~/Downloads/camilladsp-config.zip -d ~/CamillaDSP/
- mv ~/CamillaDSP/camilladsp-config-master/* ~/CamillaDSP/
- rmdir ~/CamillaDSP/camilladsp-config-master
+<pre>
+mkdir ~/CamillaDSP
+wget -O ~/Downloads/camilladsp-config.zip https://github.com/HEnquist/camilladsp-config/archive/refs/heads/master.zip
+unzip ~/Downloads/camilladsp-config.zip -d ~/CamillaDSP/
+mv ~/CamillaDSP/camilladsp-config-master/* ~/CamillaDSP/
+rmdir ~/CamillaDSP/camilladsp-config-master
+</pre>
 
 === ALSA parameters ===
 
