@@ -87,6 +87,6 @@ Web-based [https://github.com/HEnquist/camillagui-backend backend] for CamillaDS
 Look for the [https://github.com/HEnquist/camillagui-backend/releases current version] of the binary and adapt :
  VERSION='v2.1.1'
  BINARY='camillagui.zip'
- wget https://github.com/HEnquist/camillagui-backend/releases/download/$VERSION/$BINARY -P ~/Downloads/
-# sudo tar -xvf ~/Downloads/$BINARY -C /opt/
+ wget https://github.com/HEnquist/camillagui-backend/releases/download/$VERSION/$BINARY -P ~/Downloads/ 
+ # sudo tar -xvf ~/Downloads/$BINARY -C /opt/
 
